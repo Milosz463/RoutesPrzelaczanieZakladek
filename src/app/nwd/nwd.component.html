@@ -1,0 +1,13 @@
+<h3>Obliczanie NWD</h3>
+
+<form #formularzyk="ngForm" (ngSubmit)="obliczNWD()">
+    <label for="liczba">a:</label>
+    <input type="number"[(ngModel)]="a" name="liczbaa" required min="1"><br>
+    <label for="liczba">b:</label>
+    <input type="number"[(ngModel)]="b" name="liczbab" required min="1">
+    <button type="submit" [disabled]="formularzyk.invalid" class="btn btn-success">oblicz</button>
+
+    
+</form>
+
+{{nwd}}
