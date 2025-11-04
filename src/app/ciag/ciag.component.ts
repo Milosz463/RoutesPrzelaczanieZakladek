@@ -12,7 +12,7 @@ export class CiagComponent {
 a=0
 b=0
 c=0
-wynik=0;
+wynik='';
 tab:number[]=[]
 liczCiag(){
   this.tab[0]=this.a

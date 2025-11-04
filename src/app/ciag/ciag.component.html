@@ -1,13 +1,13 @@
 <h3>Ciagi</h3>
 
-<form (ngSubmit)="liczCiag()">
+<form (ngSubmit)="liczCiag()" #formularzyk="ngForm">
     <label>Wyraz początkowy</label><br>
-    <input type="number" class="form-control" [(ngModel)]="a" name="poczatkowy"><br>
+    <input type="number" class="form-control" [(ngModel)]="a" name="poczatkowy" required min="1"><br>
     <label>różnica</label><br>
-    <input type="number" class="form-control" [(ngModel)]="b" name="roznica"><br>
+    <input type="number" class="form-control" [(ngModel)]="b" name="roznica" required min="1"><br>
     <label>liczba wyrazów w ciągu</label><br>
-    <input type="number" class="form-control" [(ngModel)]="c" name="wciagu">
-    <button type="submit" class="btn btn-success">Oblicz</button>
+    <input type="number" class="form-control" [(ngModel)]="c" name="wciagu" max="100" required>
+    <button type="submit" class="btn btn-success" [disabled]="formularzyk.invalid">Oblicz</button>
 </form>
 {{wynik}}
 
